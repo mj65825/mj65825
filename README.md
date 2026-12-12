@@ -8,6 +8,10 @@ Cybersecurity analyst and Threat Researcher at KnowBe4. I investigate phishing a
 
 ## Projects
 
+### Cooling CRM
+Free, self-hosted CRM I built in December 2026 as a volunteer project for a data center cooling-liquid supplier, replacing Excel sheets and handwritten notes. Role-based access, two-factor sign-in, encrypted backups, 152 tests.
+[Live demo (fictional data)](https://mj65825.github.io/cooling-crm/) | [Repo](https://github.com/mj65825/cooling-crm)
+
 ### Vulnerability Assessment Labs
 Nmap, Nessus, and OpenVAS scans on my own machine and a Hack The Box target, with a CVSS-scored remediation report.
 [Read more](https://github.com/mj65825/cybersecurity-portfolio/tree/main/Projects/Vulnerability-Assessment-Labs)
